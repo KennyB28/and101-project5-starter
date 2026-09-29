@@ -1,7 +1,6 @@
 package com.kenny.and101_project5_starter
 
 import android.os.Bundle
-import android.util.Log
 import androidx.appcompat.app.AppCompatActivity
 import com.kenny.and101_project5_starter.databinding.ActivityMainBinding
 import com.bumptech.glide.Glide
@@ -31,6 +30,16 @@ class MainActivity : AppCompatActivity() {
             currentPokemonId++
             if (currentPokemonId > 5) currentPokemonId = 1
             displayPokemon(currentPokemonId)
+        }
+
+        binding.searchButton.setOnClickListener {
+            val input = binding.searchInput.text.toString().toIntOrNull()
+            if (input != null && input in 1..5) {
+                currentPokemonId = input
+                displayPokemon(currentPokemonId)
+            } else {
+                binding.pokemonName.text = "Error: Please enter a number between 1-5"
+            }
         }
     }
 
