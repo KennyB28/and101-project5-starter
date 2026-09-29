@@ -2,11 +2,11 @@
 
 Submitted by: **Kenny Benton Jr.**
 
-Time spent: **3** hours spent in total
+Time spent: **4** hours spent in total
 
 ## Summary
 
-**Pokédex** is an Android app that displays Pokémon data including name, type, and height. Users can browse through different Pokémon by clicking the "Next Pokémon" button. The app demonstrates API integration and JSON parsing fundamentals.
+**Pokédex** is an Android app that displays Pokémon data including name, type, and height. Users can browse through different Pokémon by clicking the "Next Pokémon" button or searching by Pokémon number. The app demonstrates API integration and JSON parsing fundamentals.
 
 If I had to describe this project in three (3) emojis, they would be: **🔴 ⚪ 🎮**
 
@@ -24,13 +24,14 @@ The following REQUIRED features are completed:
 
 The following STRETCH features are implemented:
 
-- [ ] None implemented
+- [x] Add a query to the API request (search by Pokémon number 1-5)
+- [x] Build a UI to allow users to add that query (EditText + Search button)
 
 ## Video Walkthrough
 
 Here's a video walkthrough showing the app in action:
 
-[Video Walkthrough](https://drive.google.com/file/d/1jNuo043A-sXzg2Rd9QFqd-Zf6BPV5cgn/view?usp=sharing)
+[Video Walkthrough](https://drive.google.com/file/d/1rwDQ4qcrpONiuePl2n8YV9V0Wz-ANAR7/view?usp=sharing)
 
 ## Notes
 
@@ -38,6 +39,7 @@ Here's a video walkthrough showing the app in action:
 - Implemented Glide library for efficient image loading
 - Mock Pokémon data used for demonstration
 - Button cycles through 5 different Pokémon
+- Search feature allows users to jump to any Pokémon by number
 - Clean UI with ConstraintLayout design
 
 ## License
